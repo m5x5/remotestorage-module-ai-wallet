@@ -1,0 +1,39 @@
+{
+  "name": "remotestorage-module-ai-wallet",
+  "version": "0.0.1",
+  "description": "RemoteStorage module for storing AI wallet configuration (API keys and endpoints)",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "remotestorage",
+    "ai",
+    "wallet",
+    "api-keys",
+    "unhosted"
+  ],
+  "author": "Michael Peters",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/remotestorage-module-ai-wallet"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
